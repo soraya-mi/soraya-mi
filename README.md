@@ -11,11 +11,10 @@ At Dotin I work on **Padia**, an education platform for schools, students and te
 - Built health-platform features, including custom voice/video players and map integrations
 - Mentored front-end interns
 
-### Core stack
-React · TypeScript · Next.js · Redux · Zustand · TanStack Query · Material-UI · Tailwind CSS · Vite · REST APIs
-
-### Currently learning
-Node.js and NestJS, on the path toward full-stack and AI engineering.
+### Tech stack
+- **Frontend:** React · TypeScript · Next.js · Redux · Zustand · TanStack Query · Material-UI · Tailwind CSS · Vite · REST APIs · Git
+- **AI tools:** AI-assisted development with Cursor, Codex and OpenCode; LLM API integration experience with the DeepSeek API
+- **Currently learning:** Node.js and NestJS, on the path toward full-stack and AI engineering
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/soraya-mehrabi)
